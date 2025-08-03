@@ -37,6 +37,19 @@ Talk to invest.
 ## 🎯 Demo
 🔥 **[LIVE DEMO](https://wac-sigma.vercel.app/)** 🔥
 
+## 🌐 Project Repositories
+**Core WAC repositories:**
+- [**WAC**](https://github.com/sanchaymittal/wac)
+- [**WAC Monorepo**](https://github.com/sanchaymittal/wac-monorepo)
+
+**Multi-chain support powered by Fusion Plus:**
+- [**Aptos**](https://github.com/sanchaymittal/fusion-plus-aptos)
+- [**Stellar**](https://github.com/sanchaymittal/fusion-plus-stellar)
+- [**NEAR**](https://github.com/sanchaymittal/fusion-plus-near)
+- [**Sui**](https://github.com/sanchaymittal/fusion-plus-sui)
+- [**Starknet**](https://github.com/sanchaymittal/fusion-plus-starknet)
+- [**Monad**](https://github.com/sanchaymittal/fusion-plus-monad)
+
 ## 🔮 What's Next
 🚀 **The revolution starts here:**
 - **AI-driven investment strategies**: Personalized, adaptive strategies powered by AI
